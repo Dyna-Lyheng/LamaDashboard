@@ -1,3 +1,5 @@
+import { stat } from "node:fs";
+
 export const menu = [
   {
     id: 1,
@@ -244,23 +246,23 @@ export const barChartBoxRevenue = {
   chartData: [
     {
       name: "Sun",
-      profit: 4000,
-    },
-    {
-      name: "Mon",
       profit: 3000,
     },
     {
+      name: "Mon",
+      profit: 5000,
+    },
+    {
       name: "Tue",
-      profit: 2000,
+      profit: 3000,
     },
     {
       name: "Wed",
-      profit: 2780,
+      profit: 1780,
     },
     {
       name: "Thu",
-      profit: 1890,
+      profit: 2890,
     },
     {
       name: "Fri",
@@ -328,7 +330,6 @@ export const userRows = [
     email: "comhuhmit@gmail.com",
     phone: "123 456 789",
     createdAt: "01.02.2023",
-    verified: true,
   },
   {
     id: 3,
@@ -358,6 +359,7 @@ export const userRows = [
     email: "gobtagbes@yahoo.com",
     phone: "123 456 789",
     createdAt: "01.02.2023",
+    status: "true",
   },
   {
     id: 6,
@@ -396,6 +398,7 @@ export const userRows = [
     email: "uzozor@gmail.com",
     phone: "123 456 789",
     createdAt: "01.02.2023",
+    status: "true",
   },
   {
     id: 10,

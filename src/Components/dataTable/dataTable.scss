@@ -1,0 +1,67 @@
+.dataTable {
+  height: 600px;
+  width: 100%;
+  .dataGrid {
+    padding: 20px;
+    background: white;
+    .MuiDataGrid-toolbar {
+      display: flex;
+      justify-content: space-between;
+      flex-direction: row-reverse;
+    }
+    .MuiDataGrid-columnSeparator {
+      display: none;
+    }
+    .MuiDataGrid-cell {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .MuiDataGrid-cell:focus,
+    .MuiDataGrid-cell:focus-within {
+      outline: none;
+    }
+
+    .MuiDataGrid-columnHeader:focus,
+    .MuiDataGrid-columnHeader:focus-within {
+      outline: none;
+    }
+
+    img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  .view:hover {
+    background-color: #f8f8f8;
+    border: 1px solid #026f30;
+  }
+  .delete:hover {
+    background-color: #f8f8f8;
+    border: 1px solid #d93025;
+  }
+  .view,
+  .delete {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #e4e6eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    img {
+      width: 16px;
+      height: 16px;
+      object-fit: cover;
+    }
+  }
+}

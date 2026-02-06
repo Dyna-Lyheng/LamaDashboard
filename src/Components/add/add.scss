@@ -1,0 +1,68 @@
+@import "../../styles/variables.scss";
+.add{
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    background: #0a0a0a52;
+    top:0;
+    left:0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .modal{
+        padding: 50px;
+        border-radius: 10px;
+        background-color: $main-bg;
+        position: relative;
+        h1{
+            margin-bottom: 40px;
+            font-size: 40px;
+            color: $soft-color;
+        }
+        .close{
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 30px;
+            color: $soft-color;
+            cursor: pointer;
+        }
+        form{
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 500px;
+            justify-content: space-between;
+            .item{
+                display: flex;
+                flex-direction: column;
+                gap:10px;
+                margin-bottom: 20px;
+                width: 40%;
+                label{
+                    font-size: 14px;
+                    color: $soft-color;
+                }
+                input{
+                    padding: 10px;
+                    outline: none;
+                    border: 1px solid $soft-color;
+                    color: white;
+                    background-color: transparent;
+                    color: $soft-color;
+                    border-radius: 3px;
+                }
+            }
+            button{
+                width: 100%;
+                padding: 10px;
+                border: none;
+                color: rgb(40, 37, 37);
+                font-size: 16px;
+                font-weight: 600;
+                cursor: pointer;
+                border-radius: 5px;
+            }
+        }
+    }
+
+}
