@@ -8,6 +8,8 @@ import Products from "./page/Products/Products";
 import Footer from "./Components/Footer/Footer";
 import Login from "./page/Login/Login";
 import "./styles/global.scss";
+import User from "./page/user/User";
+import Product from "./page/product/product";
 const Layout = () => {
   return (
     <div className="main">
@@ -45,6 +47,14 @@ const App = () => {
           path: "/products",
           element: <Products />,
         },
+        {
+          path: "/users/:id",
+          element: <User />,
+        },
+        {
+          path: "/products/:id",
+          element: <Product />,
+        }
       ],
     },
     {

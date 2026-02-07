@@ -1,5 +1,3 @@
-import { stat } from "node:fs";
-
 export const menu = [
   {
     id: 1,
@@ -557,8 +555,6 @@ export const products = [
     inStock: true,
   },
 ];
-
-
 
 export const singleUser = {
   id: 1,
